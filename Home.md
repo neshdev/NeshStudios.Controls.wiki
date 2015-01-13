@@ -2,7 +2,7 @@ Welcome to the NeshStudios.Controls wiki!
 
 Automatic styling:
 
-Uses c# expressions trees to filter data.
+Uses c# expressions trees to filter data on ObservableCollection<T>.
 
 ![Filters Control](https://github.com/neshdev/NeshStudios.Controls/blob/master/documentation/Filters2.png)
 
